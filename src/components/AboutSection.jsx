@@ -6,19 +6,18 @@ export const AboutSection = () => {
       {" "}
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          About <span className="text-primary"> Me</span>
+          <span className="text-primary/100">About Me</span>
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="space-y-6">
             <h3 className="text-2xl font-semibold">
-              Passionate Web Developer & Tech Creator
+              Passionate Software Engineer 
             </h3>
 
             <p className="text-muted-foreground">
-              With over 5 years of experience in web development, I specialize
-              in creating responsive, accessible, and performant web
-              applications using modern technologies.
+              A motivated software engineer who enjoys transforming ideas into clean, responsive, 
+              and user-centric applications with modern tools and thoughtful engineering.
             </p>
 
             <p className="text-muted-foreground">
@@ -36,7 +35,11 @@ export const AboutSection = () => {
 
               <a
                 href=""
-                className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+                className="px-6 py-2 rounded-full border border-primary text-primary 
+             hover:text-white 
+             transition-all duration-300
+             hover:scale-105 hover:shadow-lg 
+             bg-card hover:bg-gradient-to-r hover:from-primary hover:to-pink-500"
               >
                 Download CV
               </a>
@@ -50,7 +53,7 @@ export const AboutSection = () => {
                   <Code className="h-6 w-6 text-primary" />
                 </div>
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg"> Web Development</h4>
+                  <h4 className="font-semibold text-lg"> Software Development</h4>
                   <p className="text-muted-foreground">
                     Creating responsive websites and web applications with
                     modern frameworks.
@@ -93,3 +96,7 @@ export const AboutSection = () => {
     </section>
   );
 };
+
+
+
+

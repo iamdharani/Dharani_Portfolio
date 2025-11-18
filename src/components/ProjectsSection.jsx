@@ -3,32 +3,32 @@ import { ArrowRight, ExternalLink, Github } from "lucide-react";
 const projects = [
   {
     id: 1,
-    title: "SaaS Landing Page",
-    description: "A beautiful landing page app using React and Tailwind.",
+    title: "SmartCart",
+    description: "An e-commerce application offering smooth, flexible cart and checkout functionality.",
     image: "/projects/project1.png",
-    tags: ["React", "TailwindCSS", "Supabase"],
-    demoUrl: "#",
-    githubUrl: "#",
+    tags: ["React.js", "MERN", "MongoDB Atlas"],
+    demoUrl: "https://e-commerce-smart-cart.vercel.app",
+    githubUrl: "https://github.com/iamdharani/E-Commerce-Smart-Cart",
   },
   {
     id: 2,
-    title: "Orbit Analytics Dashboard",
+    title: "Portfolio Website",
     description:
-      "Interactive analytics dashboard with data visualization and filtering capabilities.",
+      "A modern React portfolio styled with Tailwind CSS and powered by Vite for fast performance.",
     image: "/projects/project2.png",
-    tags: ["TypeScript", "D3.js", "Next.js"],
+    tags: ["Tailwind CSS", "React", "Vite"],
     demoUrl: "#",
     githubUrl: "#",
   },
   {
     id: 3,
-    title: "E-commerce Platform",
+    title: "Food Order App",
     description:
-      "Full-featured e-commerce platform with user authentication and payment processing.",
+      "A sleek Figma-designed food order app with clean layouts, refined prototyping, and user-friendly navigation.",
     image: "/projects/project3.png",
-    tags: ["React", "Node.js", "Stripe"],
-    demoUrl: "#",
-    githubUrl: "#",
+    tags: ["UI/UX Design", "Figma", "Prototyping"],
+    demoUrl: "https://www.figma.com/proto/x28jnYYTJjjf5dAAkJuKbL/Food-Order-App?node-id=64-166&t=16wibvBzRcty4qr0-1&starting-point-node-id=56%3A112",
+    githubUrl: "https://github.com/iamdharani/Food-Order-App",
   },
 ];
 
@@ -38,7 +38,7 @@ export const ProjectsSection = () => {
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
           {" "}
-          Featured <span className="text-primary"> Projects </span>
+          <span className="text-primary/100">Featured  Projects </span>
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
@@ -50,7 +50,8 @@ export const ProjectsSection = () => {
           {projects.map((project, key) => (
             <div
               key={key}
-              className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
+              className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover 
+           border-2 border-pink-600 transition-all duration-300 hover:shadow-lg"
             >
               <div className="h-48 overflow-hidden">
                 <img
@@ -69,7 +70,11 @@ export const ProjectsSection = () => {
                   ))}
                 </div>
 
-                <h3 className="text-xl font-semibold mb-1"> {project.title}</h3>
+                <h3 className="text-xl font-semibold mb-1">
+                  < span className="bg-gradient-to-r from-primary to-pink-500 text-transparent bg-clip-text font-bold">
+                    {project.title}
+                  </span>
+                </h3>
                 <p className="text-muted-foreground text-sm mb-4">
                   {project.description}
                 </p>
@@ -100,7 +105,7 @@ export const ProjectsSection = () => {
           <a
             className="cosmic-button w-fit flex items-center mx-auto gap-2"
             target="_blank"
-            href="https://github.com/machadop1407"
+            href="https://github.com/iamdharani"
           >
             Check My Github <ArrowRight size={16} />
           </a>
