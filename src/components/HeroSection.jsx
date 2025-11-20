@@ -79,7 +79,7 @@ export const HeroSection = () => {
             <br />
 
             <span className="opacity-80">
-              Dedicated to building reliable, scalable, and user-focused applications
+              Dedicated to building reliable, scalable and user-focused applications
               using modern technologies.
             </span>
           </p>

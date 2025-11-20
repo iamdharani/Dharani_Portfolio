@@ -17,14 +17,14 @@ const projects = [
       "A modern React portfolio styled with Tailwind CSS and powered by Vite for fast performance.",
     image: "/projects/project2.png",
     tags: ["Tailwind CSS", "React", "Vite"],
-    demoUrl: "#",
-    githubUrl: "#",
+    demoUrl: "https://dharani-portfolio-chi.vercel.app",
+    githubUrl: "https://github.com/iamdharani/Dharani_Portfolio",
   },
   {
     id: 3,
     title: "Food Order App",
     description:
-      "A sleek Figma-designed food order app with clean layouts, refined prototyping, and user-friendly navigation.",
+      "A sleek Figma-designed food order app with clean layouts, refined prototyping and user-friendly navigation.",
     image: "/projects/project3.png",
     tags: ["UI/UX Design", "Figma", "Prototyping"],
     demoUrl: "https://www.figma.com/proto/x28jnYYTJjjf5dAAkJuKbL/Food-Order-App?node-id=64-166&t=16wibvBzRcty4qr0-1&starting-point-node-id=56%3A112",

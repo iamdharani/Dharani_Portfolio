@@ -60,7 +60,7 @@ export const ContactSection = () => {
                     </span>
                   </h4>
                   <a
-                    href="mailto:hello@gmail.com"
+                    href="dharanichandran77@gmail.com"
                     className="text-muted-foreground transition-colors 
                     hover:bg-gradient-to-r hover:from-primary/90 hover:to-pink-700 
                     hover:bg-clip-text hover:text-transparent"
@@ -82,7 +82,7 @@ export const ContactSection = () => {
                     </span>
                   </h4>
                   <a
-                    href="tel:+11234567890"
+                    href="7548873096"
                     className="text-muted-foreground transition-colors 
                     hover:bg-gradient-to-r hover:from-primary/90 hover:to-pink-700 
                     hover:bg-clip-text hover:text-transparent"
