@@ -75,7 +75,7 @@ export const ExperienceSection = () => {
             
             {/* 1 */}
             <div className="bg-card p-5 rounded-lg shadow-md border border-primary/20">
-              <h4 className="text-xl font-bold">Software Engineering Job Simulation</h4>
+              <h4 className="text-xl font-bold">Software Engineering <br></br>Job Simulation</h4>
               <p className="text-muted-foreground">Forage | 2025</p>
               <a href="https://drive.google.com/file/d/1Za-4EghdL_AjT-z_l2MZbBtAYkOKMEOK/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="underline">
                 <span className="bg-gradient-to-r from-primary to-pink-500 text-transparent bg-clip-text font-bold">
