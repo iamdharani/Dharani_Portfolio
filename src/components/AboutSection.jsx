@@ -34,7 +34,7 @@ export const AboutSection = () => {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1Zj-R_fC9M2cVAKO8JmkjOgRUJ0fJm8CD/view?usp=sharing"
+                href="https://drive.google.com/file/d/1-UpU_4aHzJxJzGCru7FSdzalQYxRL-hB/view?usp=sharing"
                 className="px-6 py-2 rounded-full border border-primary text-primary 
              hover:text-white 
              transition-all duration-300
